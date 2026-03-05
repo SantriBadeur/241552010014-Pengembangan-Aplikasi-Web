@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas Proyek 3 - Registrasi</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <h2 align="center">FORMULIR PENDAFTARAN</h2>
+
+    <div class="box-form">
+        <form>
+            <fieldset>
+                <legend><b>Data Pribadi</b></legend>
+                <table>
+                    <tr>
+                        <td>Nama Lengkap</td>
+                        <td>: <input type="text" name="nama" required placeholder="Nama Anda"></td>
+                    </tr>
+                    <tr>
+                        <td>Tanggal Lahir</td>
+                        <td>: <input type="date" name="tgl" required></td>
+                    </tr>
+                    <tr>
+                        <td>Jenis Kelamin</td>
+                        <td>: 
+                            <input type="radio" name="jk" value="L"> Laki-laki
+                            <input type="radio" name="jk" value="P"> Perempuan
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><b>Informasi Akun</b></legend>
+                <table>
+                    <tr>
+                        <td>Email</td>
+                        <td>: <input type="email" name="email" required></td>
+                    </tr>
+                    <tr>
+                        <td>Password</td>
+                        <td>: <input type="password" name="pass" minlength="8" required></td>
+                    </tr>
+                    <tr>
+                        <td>No. HP</td>
+                        <td>: <input type="tel" name="hp" pattern="[0-9]{10,13}" placeholder="0812..."></td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><b>Preferensi</b></legend>
+                Pilih Minat Kursus: <br>
+                <select name="kursus">
+                    <option value="">-- Silakan Pilih --</option>
+                    <optgroup label="Coding">
+                        <option value="web">Web Design</option>
+                        <option value="python">Python</option>
+                    </optgroup>
+                    <optgroup label="Lainnya">
+                        <option value="office">Ms. Office</option>
+                    </optgroup>
+                </select>
+                
+                <br><br>
+                Hobi Anda: <br>
+                <input type="checkbox" name="hobi1"> Membaca 
+                <input type="checkbox" name="hobi2"> Olahraga 
+                <input type="checkbox" name="hobi3"> Musik
+                
+                <br><br>
+                Level Skill (1-10): <br>
+                <input type="number" name="level" min="1" max="10" value="1">
+            </fieldset>
+
+            <br>
+
+            <input type="checkbox" name="setuju" required> 
+            Saya menyetujui syarat dan ketentuan.
+            
+            <br><br>
+            <input type="submit" value="DAFTAR SEKARANG">
+            <input type="reset" value="KOSONGKAN">
+        </form>
+    </div>
+
+</body>
+</html>
