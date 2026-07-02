@@ -38,7 +38,7 @@ body { font-family: 'Segoe UI', sans-serif; background: #0f172a; color: #e2e8f0;
   padding: 24px 0;
   border-right: 1px solid #334155;
 }
-.sidebar .menu-item {
+.sidebar .menu-item  {
   padding: 12px 24px;
   cursor: pointer;
   color: #94a3b8;
@@ -48,9 +48,13 @@ body { font-family: 'Segoe UI', sans-serif; background: #0f172a; color: #e2e8f0;
   gap: 10px;
   transition: background 0.15s;
 }
+
+
 .sidebar .menu-item:hover,
-.sidebar .menu-item.active { background: #0f172a; color: #38bdf8; }
+.sidebar .menu-item.active  { background: #0f172a; color: #38bdf8; }
 .sidebar .menu-item.active { border-left: 3px solid #38bdf8; }
+
+
 
 /* ── Main Content ── */
 .main { grid-area: main; padding: 24px; overflow-y: auto; }

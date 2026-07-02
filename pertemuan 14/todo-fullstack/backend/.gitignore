@@ -1,0 +1,8 @@
+# Wajib ada sebelum git init!
+# Jangan commit node_modules (besar, bisa di-install ulang)
+node_modules/
+# WAJIB: jangan bocorkan secret
+.env
+# File database SQLite (data lokal)
+prisma/dev.db
+prisma/dev.db-journal
